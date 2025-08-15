@@ -1,0 +1,6 @@
+[submodule "knowledge-frontend"]
+	path = knowledge-frontend
+	url = https://github.com/XunFlowerrr/knowledge-frontend.git
+[submodule "knowledge-backend"]
+	path = knowledge-backend
+	url = https://github.com/XunFlowerrr/knowledge-backend.git
